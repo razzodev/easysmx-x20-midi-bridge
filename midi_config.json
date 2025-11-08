@@ -1,0 +1,52 @@
+{
+  "midi_settings": {
+    "channel": 0,
+    "port_name": "IAC Driver Bus 1",
+    "velocity": 127,
+    "note": "Changed from Bome to IAC Driver to bypass Bome processing for D-Pad buttons"
+  },
+  "button_mappings": {
+    "note": "Button mappings send MIDI Note On/Off messages",
+    "mappings": {
+      "0_A_Button": 60,
+      "1_B_Button": 62,
+      "2_X_Button": 64,
+      "3_Y_Button": 65,
+      "4_LB_Left_Bumper": 80,
+      "5_RB_Right_Bumper": 69,
+      "6_Back_Select": 71,
+      "7_Start": 72,
+      "8_L3_Left_Stick_Click": 74,
+      "9_R3_Right_Stick_Click": 76,
+      "10_Guide_Home": 77,
+      "11_DPad_Up": 48,
+      "12_DPad_Down": 50,
+      "13_DPad_Left": 52,
+      "14_DPad_Right": 53
+    }
+  },
+  "analog_mappings": {
+    "note": "Analog controls send MIDI CC (Control Change) messages",
+    "mappings": {
+      "left_stick_x": 1,
+      "left_stick_y": 2,
+      "right_stick_x": 3,
+      "right_stick_y": 4,
+      "left_trigger": 5,
+      "right_trigger": 6
+    }
+  },
+  "reference": {
+    "note": "MIDI message format in Bome log",
+    "example": "90 40 7F means:",
+    "byte1": "90 = Note On, Channel 1 (in hex)",
+    "byte2": "40 = Note number in HEX (40 hex = 64 decimal)",
+    "byte3": "7F = Velocity in HEX (7F hex = 127 decimal)",
+    "common_conversions": {
+      "3C_hex": "60_decimal (C4 - Middle C)",
+      "40_hex": "64_decimal (E4)",
+      "50_hex": "80_decimal (G#5)",
+      "7F_hex": "127_decimal (max velocity)"
+    }
+  }
+}
